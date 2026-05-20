@@ -1,0 +1,33 @@
+# Datasets (re-downloadable from LIBERO scripts)
+datasets/
+
+# Build artifacts
+libero.egg-info/
+*.egg-info/
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Big binaries — keep out of git
+scripts/videos/
+*.mp4
+*.hdf5
+*.h5
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Conda / venv
+.venv/
+venv/
+
+# Backups
+*.bak
